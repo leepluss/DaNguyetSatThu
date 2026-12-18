@@ -61,28 +61,40 @@ dựng pipeline xử lý asset, kiểm thử tự động và đóng gói cho ba
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/media/shot-menu.jpg" alt="Menu chính" /></td>
-    <td width="50%"><img src="docs/media/shot-combat.jpg" alt="Chiến đấu" /></td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/media/shot-menu.jpg" alt="Menu chính" width="100%" /><br/>
+      <b>Menu chính</b><br/>
+      <sub>Nền tranh mực chuyển cảnh, đốm lửa, hiệu ứng rê chuột</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/media/shot-combat.jpg" alt="Chiến đấu" width="100%" /><br/>
+      <b>Chiến đấu</b><br/>
+      <sub>Liên kích, vòng hồi chiêu, thanh chiêu cuối</sub>
+    </td>
   </tr>
   <tr>
-    <td align="center"><sub><b>Menu chính</b> · nền tranh mực chuyển cảnh, đốm lửa, hiệu ứng rê chuột</sub></td>
-    <td align="center"><sub><b>Chiến đấu</b> · liên kích, vòng hồi chiêu, thanh chiêu cuối</sub></td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/media/shot-camp.jpg" alt="Trại lửa" width="100%" /><br/>
+      <b>Trại lửa</b><br/>
+      <sub>Nhân vật phụ, Lực chiến, các bảng nâng cấp</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/media/shot-gear.jpg" alt="Trang bị" width="100%" /><br/>
+      <b>Trang bị</b><br/>
+      <sub>6 ô đồ, 5 độ hiếm, mặc nhanh, phân giải nhanh</sub>
+    </td>
   </tr>
   <tr>
-    <td><img src="docs/media/shot-camp.jpg" alt="Trại lửa" /></td>
-    <td><img src="docs/media/shot-gear.jpg" alt="Trang bị" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Trại lửa</b> · nhân vật phụ, Lực chiến, các bảng nâng cấp</sub></td>
-    <td align="center"><sub><b>Trang bị</b> · 6 ô đồ, 5 độ hiếm, mặc nhanh, phân giải nhanh</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/media/shot-stage.jpg" alt="Chọn ải" /></td>
-    <td><img src="docs/media/shot-story.jpg" alt="Tranh truyện" /></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Chọn ải</b> · lộ trình phòng, điều kiện huy hiệu, quà mốc</sub></td>
-    <td align="center"><sub><b>Tranh truyện</b> · mở đầu và giới thiệu từng chương</sub></td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/media/shot-stage.jpg" alt="Chọn ải" width="100%" /><br/>
+      <b>Chọn ải</b><br/>
+      <sub>Lộ trình phòng, điều kiện huy hiệu, quà mốc</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="docs/media/shot-story.jpg" alt="Tranh truyện" width="100%" /><br/>
+      <b>Tranh truyện</b><br/>
+      <sub>Mở đầu và giới thiệu từng chương</sub>
+    </td>
   </tr>
 </table>
 
@@ -238,9 +250,50 @@ Tài liệu chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 |---|---|---|
 | 🪟 **Windows 10/11** | [**DaNguyetSatThu-Windows.exe**](../../releases/latest/download/DaNguyetSatThu-Windows.exe) · 125 MB | Bấm đúp để chạy, không cần cài. Nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway** |
 | 🤖 **Android** | [**DaNguyetSatThu-Android.apk**](../../releases/latest/download/DaNguyetSatThu-Android.apk) · 30 MB | Mở file, cho phép cài từ nguồn ngoài, rồi cài |
-| 🌐 **Trình duyệt** | [Tải mã nguồn](../../archive/refs/heads/main.zip) | Cài [Node.js](https://nodejs.org) LTS, giải nén, bấm đúp `play.bat` (Windows) hoặc `play.command` (macOS, Linux) |
+| 🌐 **Trình duyệt** (Windows, macOS, Linux, điện thoại cùng Wi-Fi) | [Tải bộ chạy game (ZIP)](../../archive/refs/heads/main.zip) | Xem hướng dẫn ngay bên dưới |
 
 Các phiên bản cũ hơn nằm ở trang [Releases](../../releases).
+
+### 🌐 Chơi trên trình duyệt (không cần biết code)
+
+Game chưa có bản chơi online. Bạn chạy game ngay trên máy mình theo các bước sau, chỉ cần làm một lần:
+
+1. **Cài Node.js.** Vào [nodejs.org](https://nodejs.org), tải bản **LTS** rồi cài như phần mềm bình thường (bấm Next đến hết).
+2. **Tải game.** Bấm [Tải bộ chạy game (ZIP)](../../archive/refs/heads/main.zip), rồi **giải nén** file vừa tải. Đừng chạy thẳng trong file ZIP.
+3. **Mở game.** Trong thư mục vừa giải nén:
+   - **Windows**: bấm đúp `play.bat`. Nếu Windows báo *"Windows protected your PC"*, chọn **More info → Run anyway**.
+   - **macOS**: bấm chuột phải vào `play.command`, chọn **Open**. Nếu báo không chạy được, mở Terminal gõ `chmod +x ` (có dấu cách), kéo file `play.command` vào cửa sổ Terminal rồi Enter.
+   - **Linux**: mở Terminal trong thư mục đó, gõ `bash play.command`.
+4. **Chờ lần đầu.** Một cửa sổ chữ đen hiện ra, tự tải thư viện (khoảng 800 MB, cần mạng) và dựng game, mất vài phút.
+   Xong là trình duyệt tự mở game. Nên dùng **Chrome** hoặc **Edge**.
+5. **Chơi.** Giữ cửa sổ chữ đen mở trong lúc chơi. Muốn tắt game thì đóng cửa sổ đó.
+
+**Lần sau** chỉ cần bấm đúp lại `play.bat` (hoặc `play.command`). Không phải tải lại thư viện nên mở nhanh hơn nhiều.
+
+<details>
+<summary><b>📱 Chơi trên điện thoại, máy tính bảng</b></summary>
+<br/>
+
+1. Chạy game trên máy tính như các bước trên. Điện thoại và máy tính phải **cùng một mạng Wi-Fi**.
+2. Trong cửa sổ chữ đen, tìm dòng `Network:`, ví dụ `http://192.168.1.5:4173/`.
+3. Mở địa chỉ đó bằng Chrome (Android) hoặc Safari (iPhone, iPad).
+4. Nếu Windows hỏi có cho Node.js truy cập mạng không, chọn **Allow access**. Nếu không, điện thoại sẽ không vào được.
+
+</details>
+
+<details>
+<summary><b>🛠️ Gặp lỗi?</b></summary>
+<br/>
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| Cửa sổ báo *"Chưa có Node.js"* | Cài Node.js ở bước 1, tắt cửa sổ rồi chạy lại `play.bat` |
+| Báo lỗi lúc tải thư viện | Kiểm tra mạng, xóa thư mục `node_modules` trong thư mục game (nếu có) rồi chạy lại |
+| Trình duyệt không tự mở | Copy địa chỉ dòng `Local:` (ví dụ `http://localhost:4173/`) dán vào trình duyệt |
+| Mở lại game mà mất tiến độ | Game lưu theo địa chỉ trong trình duyệt. Nếu cổng 4173 bận, game chạy ở cổng khác (4174, 4175...) và đó là bản lưu riêng. Tắt các cửa sổ game cũ rồi mở lại, hoặc dùng **Cài đặt → File lưu → Xuất / Nhập** để chuyển tiến độ |
+| Game giật, chậm | Vào **Cài đặt → Đồ họa** và hạ mức chất lượng |
+
+</details>
 
 <details>
 <summary><b>⌨️ Điều khiển</b></summary>
@@ -322,7 +375,9 @@ npm run dev      # http://localhost:5173
 npm test
 ```
 
-Download: [Windows EXE](../../releases/latest/download/DaNguyetSatThu-Windows.exe) · [Android APK](../../releases/latest/download/DaNguyetSatThu-Android.apk) · [all releases](../../releases). Code is MIT-licensed. Asset sources are listed in [docs/ASSET_CREDITS.md](docs/ASSET_CREDITS.md).
+Download: [Windows EXE](../../releases/latest/download/DaNguyetSatThu-Windows.exe) · [Android APK](../../releases/latest/download/DaNguyetSatThu-Android.apk) · [all releases](../../releases).
+
+**Play in the browser without coding:** install [Node.js](https://nodejs.org) LTS, download the [ZIP](../../archive/refs/heads/main.zip) and extract it, then double-click `play.bat` (Windows) or `play.command` (macOS; on Linux run `bash play.command`). The first run downloads libraries and builds the game, which takes a few minutes. Your browser then opens the game. Keep the console window open while playing. Phones on the same Wi-Fi can open the `Network:` address it prints. Code is MIT-licensed. Asset sources are listed in [docs/ASSET_CREDITS.md](docs/ASSET_CREDITS.md).
 
 ---
 
