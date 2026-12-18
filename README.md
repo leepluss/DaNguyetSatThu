@@ -27,8 +27,8 @@
 
 <br/><br/>
 
-| 🗺 **3 chương · 9 ải** | 👹 **20 loại quái · 3 boss** | 🔊 **118 SFX tổng hợp bằng code** | 🤝 **Co-op LAN 4 người** | ✅ **653 test tự động** |
-|:---:|:---:|:---:|:---:|:---:|
+| 🗺 **3 chương · 9 ải** | 👹 **20 loại quái · 3 boss** | 🔊 **118 SFX tổng hợp bằng code** | 🤝 **Co-op LAN 4 người** |
+|:---:|:---:|:---:|:---:|
 
 [Giới thiệu](#-giới-thiệu) · [Tải game](#-tải-game) · [Hình ảnh](#-hình-ảnh) · [Tính năng](#-tính-năng) · [Điểm nhấn kỹ thuật](#-điểm-nhấn-kỹ-thuật) · [Kiến trúc](#-kiến-trúc) · [Điều khiển](#-điều-khiển) · [Lập trình viên](#-dành-cho-lập-trình-viên) · [Giấy phép](#-giấy-phép-và-ghi-công)
 

@@ -27,8 +27,8 @@
 
 <br/><br/>
 
-| 🗺 **3 chapters · 9 stages** | 👹 **20 enemy types · 3 bosses** | 🔊 **118 SFX synthesized in code** | 🤝 **4-player LAN co-op** | ✅ **653 automated tests** |
-|:---:|:---:|:---:|:---:|:---:|
+| 🗺 **3 chapters · 9 stages** | 👹 **20 enemy types · 3 bosses** | 🔊 **118 SFX synthesized in code** | 🤝 **4-player LAN co-op** |
+|:---:|:---:|:---:|:---:|
 
 [About](#-about) · [Download](#-download) · [Screenshots](#-screenshots) · [Features](#-features) · [Engineering](#-engineering-highlights) · [Architecture](#-architecture) · [Controls](#-controls) · [Development](#-development) · [License](#-license-and-credits)
 
