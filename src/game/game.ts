@@ -172,7 +172,7 @@ export class Game {
       flushEvents: () => this.flushEvents(),
       simulate: (dt) => this.simulate(dt),
     });
-    this.auto = new AutoPlayController(this.bus);
+    this.auto = new AutoPlayController(this.bus, (stageId) => !isTutorialStage(stageId) && (this.meta.stageRecord(stageId)?.clears ?? 0) > 0);
     this.bossIntro = new BossIntro(this.bus, this.world, this.renderer);
     const ctx: PresentationContext = {
       bus: this.bus,

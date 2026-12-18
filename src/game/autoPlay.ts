@@ -6,26 +6,47 @@ import type { AutoPlayApi } from "./context";
 
 const MANUAL_HOLD_MS = 700;
 
+export type AutoPlayGate = (stageId: string) => boolean;
+
 export class AutoPlayController implements AutoPlayApi {
   private readonly pilot: AutoPilot;
   private enabled = false;
+  private allowed = false;
   private manualUntil = 0;
   private readonly listeners = new Set<(on: boolean) => void>();
+  private readonly offs: Array<() => void>;
 
-  constructor(bus: SimEventBus) {
+  constructor(bus: SimEventBus, gate: AutoPlayGate) {
     this.pilot = new AutoPilot(bus);
+    this.offs = [bus.on("runStart", (e) => this.setAvailable(gate(e.stageId)))];
   }
 
   get on(): boolean {
     return this.enabled;
   }
 
+  get available(): boolean {
+    return this.allowed;
+  }
+
   set(on: boolean): void {
-    if (on === this.enabled) return;
-    this.enabled = on;
+    const next = on && this.allowed;
+    if (next === this.enabled) return;
+    this.enabled = next;
     this.manualUntil = 0;
     this.pilot.reset();
-    for (const fn of this.listeners) fn(on);
+    this.notify();
+  }
+
+  setAvailable(allowed: boolean): void {
+    if (allowed === this.allowed) return;
+    this.allowed = allowed;
+    if (!allowed && this.enabled) {
+      this.enabled = false;
+      this.manualUntil = 0;
+      this.pilot.reset();
+    }
+    this.notify();
   }
 
   onChange(fn: (on: boolean) => void): () => void {
@@ -45,7 +66,13 @@ export class AutoPlayController implements AutoPlayApi {
   }
 
   dispose(): void {
+    for (const off of this.offs) off();
+    this.offs.length = 0;
     this.listeners.clear();
     this.pilot.dispose();
+  }
+
+  private notify(): void {
+    for (const fn of this.listeners) fn(this.enabled);
   }
 }

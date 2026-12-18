@@ -205,7 +205,7 @@ Tài liệu chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - Chuỗi 4 đòn, lướt bất tử, 3 kỹ năng và chiêu cuối Huyết Nguyệt Thực
 - Đâm lưng, đánh dấu rồi kết liễu, mốc liên kích
 - Quái thường, tinh anh, boss hai giai đoạn có màn giới thiệu
-- Chế độ tự đánh: AI tự né, dùng chiêu, chọn ân thưởng
+- Chế độ tự đánh cho ải đã qua: AI tự né, dùng chiêu, chọn ân thưởng
 
 **🗺️ Tiến trình**
 - 3 chương: Rừng Rễ Đen, Hang Tinh Thể, Thành Chìm
@@ -254,7 +254,7 @@ Các phiên bản cũ hơn nằm ở trang [Releases](../../releases).
 | Kỹ năng | Q, E, R | Nút kỹ năng |
 | Chiêu cuối | F | Nút chiêu cuối |
 | Xem ân thưởng đã nhặt | Tab | |
-| Tự đánh | T | Nút Tự đánh |
+| Tự đánh (mở ở ải đã qua) | T | Nút Tự đánh |
 | Tạm dừng, cài đặt | Esc | Nút tạm dừng |
 | Ở trại: Trang bị, Nguyệt Ấn, Rương, Codex, Xuất chinh | C, N, B, J, F | Chạm nút |
 

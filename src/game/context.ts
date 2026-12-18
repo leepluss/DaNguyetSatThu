@@ -73,6 +73,7 @@ export interface PresentationContext {
 
 export interface AutoPlayApi {
   readonly on: boolean;
+  readonly available: boolean;
   set(on: boolean): void;
   onChange(fn: (on: boolean) => void): () => void;
 }
