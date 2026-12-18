@@ -1,51 +1,47 @@
-<p align="center">
-  <img src="docs/media/banner.jpg" alt="Dạ Nguyệt Sát Thủ" width="100%" />
-</p>
-
-<h1 align="center">Dạ Nguyệt Sát Thủ</h1>
-
-<p align="center">
-  <b>Game hành động roguelite góc nhìn từ trên xuống, một mã nguồn chạy trên Web, Windows và Android.</b><br/>
-  <sub>A top-down action roguelite: one codebase for the web, Windows and Android.</sub>
-</p>
-
-<p align="center">
-  <img alt="Babylon.js 9" src="https://img.shields.io/badge/Babylon.js-9-BB464B?style=flat-square&logo=babylondotjs&logoColor=white" />
-  <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="Vite 8" src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" />
-  <img alt="Web Audio API" src="https://img.shields.io/badge/Web%20Audio-API-E8590C?style=flat-square" />
-  <img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-LAN%20co--op-333333?style=flat-square&logo=webrtc&logoColor=white" />
-  <img alt="Tests" src="https://img.shields.io/badge/tests-648%20passed-2EA043?style=flat-square&logo=vitest&logoColor=white" />
-  <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-6E7681?style=flat-square" />
-</p>
-
-<p align="center">
-  <a href="../../releases/download/v0.0.1/DaNguyetSatThu-0.0.1-portable.exe"><b>🪟 Tải cho Windows</b></a> &nbsp;·&nbsp;
-  <a href="../../releases/download/v0.0.1/DaNguyetSatThu-Android.apk"><b>🤖 Tải cho Android</b></a> &nbsp;·&nbsp;
-  <a href="docs/media/gameplay.mp4"><b>🎬 Xem clip 42 giây</b></a> &nbsp;·&nbsp;
-  <a href="#-điểm-nhấn-kỹ-thuật"><b>🧠 Điểm nhấn kỹ thuật</b></a> &nbsp;·&nbsp;
-  <a href="#english"><b>🌐 English</b></a>
-</p>
-
-<p align="center">
-  <img src="docs/media/gameplay.gif" alt="Gameplay" width="780" />
-</p>
-
 <div align="center">
 
-| 🗺️ 3 chương · 9 ải | 👹 20 loại quái · 3 boss | 🔊 118 SFX tổng hợp bằng code | 🤝 Co-op LAN 4 người | ✅ 648 test | 📦 Web · Windows · Android |
-|:---:|:---:|:---:|:---:|:---:|:---:|
+<img src="docs/media/banner.jpg" alt="Dạ Nguyệt Sát Thủ" width="100%" />
+
+# Dạ Nguyệt Sát Thủ
+
+**Game hành động roguelite góc nhìn từ trên xuống · Web · Windows · Android**
+
+[Tiếng Việt](README.md) &nbsp;|&nbsp; [English](README.en.md)
+
+<a href="https://github.com/leepluss/DaNguyetSatThu/releases/tag/v0.0.1"><img alt="Phiên bản" src="https://img.shields.io/github/v/release/leepluss/DaNguyetSatThu?style=flat-square&label=phi%C3%AAn%20b%E1%BA%A3n&color=BB464B" /></a>
+<a href="https://github.com/leepluss/DaNguyetSatThu/releases"><img alt="Lượt tải" src="https://img.shields.io/github/downloads/leepluss/DaNguyetSatThu/total?style=flat-square&label=l%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=2EA043" /></a>
+<img alt="Nền tảng" src="https://img.shields.io/badge/n%E1%BB%81n%20t%E1%BA%A3ng-Web%20%7C%20Windows%20%7C%20Android-6E7681?style=flat-square" />
+<a href="LICENSE"><img alt="Giấy phép MIT" src="https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-MIT-6E7681?style=flat-square" /></a>
+
+<br/>
+
+<a href="https://github.com/leepluss/DaNguyetSatThu/releases/download/v0.0.1/DaNguyetSatThu-0.0.1-portable.exe"><img alt="Tải cho Windows" src="https://img.shields.io/badge/Windows-T%E1%BA%A3i%20v%E1%BB%81%20(125%20MB)-0078D4?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0zIDNoOC40djguNEgzek0xMi42IDNIMjF2OC40aC04LjR6TTMgMTIuNmg4LjRWMjFIM3pNMTIuNiAxMi42SDIxVjIxaC04LjR6Ii8%2BPC9zdmc%2B" /></a>
+<a href="https://github.com/leepluss/DaNguyetSatThu/releases/download/v0.0.1/DaNguyetSatThu-Android.apk"><img alt="Tải cho Android" src="https://img.shields.io/badge/Android-T%E1%BA%A3i%20v%E1%BB%81%20(29%2C9%20MB)-3DDC84?style=for-the-badge&logo=android&logoColor=white" /></a>
+<a href="https://github.com/leepluss/DaNguyetSatThu/releases/tag/v0.0.1"><img alt="Ghi chú phát hành v0.0.1" src="https://img.shields.io/badge/Ghi%20ch%C3%BA%20ph%C3%A1t%20h%C3%A0nh-v0.0.1-24292F?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="docs/media/gameplay.gif" alt="Gameplay" width="780" />
+
+<sub>🎬 Xem clip đầy đủ 42 giây có tiếng: <a href="docs/media/gameplay.mp4">gameplay.mp4</a></sub>
+
+<br/><br/>
+
+| 🗺 **3 chương · 9 ải** | 👹 **20 loại quái · 3 boss** | 🔊 **118 SFX tổng hợp bằng code** | 🤝 **Co-op LAN 4 người** | ✅ **653 test tự động** |
+|:---:|:---:|:---:|:---:|:---:|
+
+[Giới thiệu](#-giới-thiệu) · [Tải game](#-tải-game) · [Hình ảnh](#-hình-ảnh) · [Tính năng](#-tính-năng) · [Điểm nhấn kỹ thuật](#-điểm-nhấn-kỹ-thuật) · [Kiến trúc](#-kiến-trúc) · [Điều khiển](#-điều-khiển) · [Lập trình viên](#-dành-cho-lập-trình-viên) · [Giấy phép](#-giấy-phép-và-ghi-công)
 
 </div>
 
 ---
 
-## 🌙 Về dự án
+## 📖 Giới thiệu
 
 > *Một nghìn năm trước, Thực Nguyệt cắn mất nửa vầng trăng. Mảnh trăng rơi xuống, đục thủng mặt đất thành Vực.*
 
 Người chơi vào vai **Dạ Liêm**, sát thủ song kiếm mang Huyết Nguyệt Ấn bị cấm, chém đường xuống từng tầng của Vực.
-Mỗi lượt là 10 phòng đấu: dọn quái, chọn 1 trong 3 ân thưởng, rồi đối mặt boss hai giai đoạn. Hết lượt, người chơi về
+Mỗi lượt gồm 10 phòng đấu: dọn quái, chọn 1 trong 3 ân thưởng, rồi đối mặt boss hai giai đoạn. Hết lượt, người chơi về
 trại lửa nâng trang bị, mở cây Nguyệt Ấn và tiếp tục xuống sâu hơn.
 
 ```
@@ -57,7 +53,71 @@ trại lửa nâng trang bị, mở cây Nguyệt Ấn và tiếp tục xuống 
 Đây là dự án cá nhân làm trọn vòng đời một game: thiết kế gameplay, lập trình engine và giao diện, thiết kế âm thanh,
 dựng pipeline xử lý asset, kiểm thử tự động và đóng gói cho ba nền tảng.
 
-## 🖼️ Hình ảnh
+## 📥 Tải game
+
+> [!TIP]
+> **Bản phát hành mới nhất: [v0.0.1](https://github.com/leepluss/DaNguyetSatThu/releases/tag/v0.0.1)**. Có sẵn bản Windows và Android, tải về là chơi.
+> Xem [ghi chú phát hành](https://github.com/leepluss/DaNguyetSatThu/releases/tag/v0.0.1) hoặc [tất cả phiên bản](https://github.com/leepluss/DaNguyetSatThu/releases).
+
+| Nền tảng | File | Dung lượng | Cách cài |
+|---|---|:---:|---|
+| 🖥 **Windows 10/11** (64-bit) | [`DaNguyetSatThu-0.0.1-portable.exe`](https://github.com/leepluss/DaNguyetSatThu/releases/download/v0.0.1/DaNguyetSatThu-0.0.1-portable.exe) | 125 MB | Bấm đúp để chạy, không cần cài. Nếu SmartScreen cảnh báo, chọn **More info → Run anyway** |
+| 📱 **Android 8.0+** | [`DaNguyetSatThu-Android.apk`](https://github.com/leepluss/DaNguyetSatThu/releases/download/v0.0.1/DaNguyetSatThu-Android.apk) | 29,9 MB | Mở file, cho phép cài từ nguồn không xác định, rồi cài |
+| 🌐 **Trình duyệt** | [Mã nguồn (ZIP)](https://github.com/leepluss/DaNguyetSatThu/archive/refs/heads/main.zip) | | Làm theo [hướng dẫn bên dưới](#chơi-trên-trình-duyệt) |
+
+<details>
+<summary><b>Mã kiểm tra SHA-256</b></summary>
+<br/>
+
+| File | SHA-256 |
+|---|---|
+| `DaNguyetSatThu-0.0.1-portable.exe` | `ebec43b439d75b5320fe6bb02b69469ab15bc3f974c37eca20f7ef85aa7445a5` |
+| `DaNguyetSatThu-Android.apk` | `2731e69810570bddf865fefb4c39c08fcf3b68ec1d1053089527d9720b8d0a33` |
+
+Trên Windows, mở PowerShell trong thư mục chứa file, gõ `Get-FileHash <tên file>` rồi so với bảng trên.
+
+</details>
+
+### Chơi trên trình duyệt
+
+> [!NOTE]
+> Game chưa có bản chơi online. Bạn chạy game ngay trên máy mình, chỉ cần cài đặt một lần.
+
+1. **Cài Node.js.** Vào [nodejs.org](https://nodejs.org), tải bản **LTS** rồi cài như phần mềm bình thường.
+2. **Tải game.** Tải [mã nguồn (ZIP)](https://github.com/leepluss/DaNguyetSatThu/archive/refs/heads/main.zip) rồi **giải nén**. Đừng chạy thẳng trong file ZIP.
+3. **Mở game.** Trong thư mục vừa giải nén:
+   - **Windows**: bấm đúp `play.bat`. Nếu Windows báo *"Windows protected your PC"*, chọn **More info → Run anyway**.
+   - **macOS**: bấm chuột phải vào `play.command`, chọn **Open**. Nếu báo không chạy được, mở Terminal, gõ `chmod +x ` (có dấu cách), kéo file `play.command` vào cửa sổ rồi nhấn Enter.
+   - **Linux**: mở Terminal trong thư mục đó, gõ `bash play.command`.
+4. **Chờ lần đầu.** Cửa sổ dòng lệnh tự tải thư viện (khoảng 800 MB, cần mạng) và dựng game trong vài phút, xong thì trình duyệt tự mở game. Nên dùng **Chrome** hoặc **Edge**.
+5. **Chơi.** Giữ cửa sổ dòng lệnh mở trong lúc chơi, đóng nó khi muốn tắt game. Lần sau chỉ cần bấm đúp lại, game mở nhanh hơn nhiều.
+
+<details>
+<summary><b>Chơi trên điện thoại, máy tính bảng</b></summary>
+<br/>
+
+1. Chạy game trên máy tính như các bước trên. Điện thoại và máy tính phải **cùng một mạng Wi-Fi**.
+2. Trong cửa sổ dòng lệnh, tìm dòng `Network:`, ví dụ `http://192.168.1.5:4173/`.
+3. Mở địa chỉ đó bằng Chrome (Android) hoặc Safari (iPhone, iPad).
+4. Nếu Windows hỏi có cho Node.js truy cập mạng không, chọn **Allow access**, nếu không điện thoại sẽ không vào được.
+
+</details>
+
+<details>
+<summary><b>Gặp lỗi?</b></summary>
+<br/>
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| Cửa sổ báo *"Chưa có Node.js"* | Cài Node.js ở bước 1, tắt cửa sổ rồi chạy lại `play.bat` |
+| Báo lỗi lúc tải thư viện | Kiểm tra mạng, xóa thư mục `node_modules` trong thư mục game (nếu có) rồi chạy lại |
+| Trình duyệt không tự mở | Copy địa chỉ ở dòng `Local:` (ví dụ `http://localhost:4173/`) dán vào trình duyệt |
+| Mở lại game mà mất tiến độ | Game lưu theo địa chỉ trong trình duyệt. Nếu cổng 4173 bận, game chạy ở cổng khác (4174, 4175...) với bản lưu riêng. Tắt các cửa sổ game cũ rồi mở lại, hoặc dùng **Cài đặt → File lưu → Xuất / Nhập** để chuyển tiến độ |
+| Game giật, chậm | Vào **Cài đặt → Đồ họa** và hạ mức chất lượng |
+
+</details>
+
+## 📸 Hình ảnh
 
 <table>
   <tr>
@@ -100,114 +160,7 @@ dựng pipeline xử lý asset, kiểm thử tự động và đóng gói cho ba
 
 <p align="center"><img src="docs/media/screens.jpg" alt="Khoảnh khắc chiến đấu" width="100%" /></p>
 
-## 🧠 Điểm nhấn kỹ thuật
-
-<table>
-<tr><td width="34%" valign="top">
-
-### 🎯 Mô phỏng tất định
-</td><td valign="top">
-
-Luật chơi chạy ở bước cố định **60 Hz**, dùng RNG có seed, **không chạm DOM hay Babylon**. Ranh giới này được canh tự động
-bằng một `tsconfig` riêng và một test ranh giới. Nhờ vậy cùng một mô phỏng dùng được cho cả trò chơi, test chạy
-không giao diện trên Node, bộ mô phỏng cân bằng độ khó và co-op mạng.
-</td></tr>
-<tr><td valign="top">
-
-### 🤝 Co-op LAN không server
-</td><td valign="top">
-
-Tối đa 4 người qua **WebRTC DataChannel**. Thông tin kết nối (SDP) được nén còn khoảng **120 ký tự** để nhét vừa một
-**mã QR**: quét là vào phòng, không cần server tín hiệu hay STUN. Máy chủ phòng giữ mô phỏng duy nhất và gửi
-**snapshot nén delta 30 lần mỗi giây**.
-</td></tr>
-<tr><td valign="top">
-
-### ⚔️ "Cảm giác đánh" điều khiển bằng dữ liệu
-</td><td valign="top">
-
-Mọi đòn đánh là dữ liệu: khung ra đòn, vùng trúng, khoảng hủy đòn, bộ đệm phím. Các hiệu ứng **dừng hình riêng từng
-thực thể**, rung camera tích lũy, số sát thương và vạch cảnh báo ba pha của quái đều phản ứng theo sự kiện, nên chỉnh
-nhịp trận đấu không phải sửa logic.
-</td></tr>
-<tr><td valign="top">
-
-### 🔊 Âm thanh thủ tục và trộn thích ứng
-</td><td valign="top">
-
-**118 SFX tổng hợp hoàn toàn bằng code** (Python DSP, seed cố định, tự kiểm tra clip, tiếng tách, DC, chỗ nối vòng lặp).
-Âm giao diện tổng hợp lúc chạy bằng **Web Audio API**. Nhạc crossfade giữa các khu vực, tự hạ nhỏ ở cú kết liễu và khi hạ boss,
-bị lọc thông thấp kèm tiếng tim đập khi máu thấp. Tiếng vung kiếm đổi cao độ theo nhịp combo.
-</td></tr>
-<tr><td valign="top">
-
-### 🧰 Pipeline asset tự động
-</td><td valign="top">
-
-Script Node (glTF-Transform, meshoptimizer) và Python (Pillow, numpy, scipy) chuẩn hóa model, gắn vũ khí, cắt animation,
-gộp atlas texture, đổi màu quái theo chương, xử lý texture VFX và ảnh giao diện. Asset gốc vào, asset tối ưu cho game ra.
-</td></tr>
-<tr><td valign="top">
-
-### 📦 Một mã nguồn, ba nền tảng
-</td><td valign="top">
-
-**PWA** chơi offline với service worker tự viết, bảng phiên bản điền lúc build. **Electron** cho EXE portable trên Windows,
-**Capacitor** cho APK Android. Hỗ trợ bàn phím, chuột và cảm ứng, ba mức chất lượng đồ họa.
-</td></tr>
-<tr><td valign="top">
-
-### ✅ Chất lượng mã
-</td><td valign="top">
-
-TypeScript ở chế độ strict nhất (`exactOptionalPropertyTypes`, `noUncheckedIndexedAccess`), **648 test Vitest** trên 67 file,
-CI GitHub Actions kiểm kiểu, chạy test và build ở mỗi lần push.
-</td></tr>
-</table>
-
-## 🧩 Kiến trúc
-
-Mọi thứ nhìn thấy và nghe thấy chỉ phản ứng theo sự kiện do mô phỏng phát ra. Làm co-op vì thế chỉ còn là gửi lệnh đi
-một chiều và gửi trạng thái về chiều kia.
-
-```mermaid
-flowchart LR
-  input["input/<br/>bàn phím, chuột, cảm ứng"] -->|InputCommand| sim
-  net["net/<br/>co-op WebRTC"] -->|InputCommand từ máy khác| sim
-  sim["sim/ + data/<br/>bước cố định 60 Hz<br/>RNG có seed, không DOM"] -->|SimEvent| bus((bus sự kiện))
-  bus --> render["render/<br/>scene Babylon"]
-  bus --> vfx["vfx/"]
-  bus --> audio["audio/"]
-  bus --> ui["ui/<br/>HUD HTML"]
-  sim -->|WorldSnapshot| net
-  meta["meta/<br/>lưu game, trang bị, ấn"] --> sim
-```
-
-<details>
-<summary><b>📁 Cấu trúc thư mục</b></summary>
-<br/>
-
-| Thư mục | Nội dung |
-|---|---|
-| `src/sim` | Luật chơi thuần: thực thể, chiến đấu, AI quái, điều phối lượt chơi |
-| `src/data` | Mọi con số chỉnh được: đòn đánh, quái, ân thưởng, ải, trang bị, cây ấn, lời truyện |
-| `src/render` | Scene Babylon, nhân vật, trộn animation, phòng đấu, trại lửa, viền mực |
-| `src/vfx`, `src/audio` | Hiệu ứng hình và âm thanh, chạy theo `SimEvent` |
-| `src/ui` | HUD, menu, các bảng ở trại, đa ngôn ngữ, hiệu ứng giao diện |
-| `src/input` | Gộp bàn phím, chuột, cảm ứng thành `InputCommand` cho từng người chơi |
-| `src/net` | Phiên co-op, nén SDP, snapshot delta, mã QR |
-| `src/meta` | File lưu, đồ rơi, rương, tiến trình |
-| `src/game` | Ghép các tầng, vòng lặp chính, chế độ tự đánh |
-| `public/assets` | Model, nhạc, SFX, texture, tranh truyện, ảnh giao diện |
-| `tools/` | Pipeline asset và bộ mô phỏng cân bằng |
-| `sandbox/` | Trang thử độc lập cho VFX, HUD, trại lửa, co-op, xem model |
-| `electron/`, `android/` | Vỏ đóng gói Windows và Android |
-
-Tài liệu chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
-
-</details>
-
-## ✨ Nội dung game
+## ✨ Tính năng
 
 <table>
 <tr>
@@ -232,7 +185,7 @@ Tài liệu chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - 6 ô trang bị, 5 độ hiếm, ngoại hình đổi theo đồ đang mặc
 - Cây Nguyệt Ấn 17 nút trên 6 nhánh
 - Rương có cơ chế bảo hiểm, Codex quái, 21 mảnh ký ức
-- Lưu bằng IndexedDB, xuất và nhập mã lưu để chuyển máy
+- Lưu bằng IndexedDB, xuất và nhập file lưu để chuyển máy
 
 **🎨 Trình bày**
 - Đổ bóng chia bậc kèm viền mực, hợp tranh mực trong truyện
@@ -244,100 +197,120 @@ Tài liệu chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 </tr>
 </table>
 
-## 🎮 Chơi thử
+## 🧠 Điểm nhấn kỹ thuật
 
-| Nền tảng | Tải về | Cách chơi |
-|---|---|---|
-| 🪟 **Windows 10/11** | [**DaNguyetSatThu-0.0.1-portable.exe**](../../releases/download/v0.0.1/DaNguyetSatThu-0.0.1-portable.exe) · 125 MB | Bấm đúp để chạy, không cần cài. Nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway** |
-| 🤖 **Android 8.0+** | [**DaNguyetSatThu-Android.apk**](../../releases/download/v0.0.1/DaNguyetSatThu-Android.apk) · 29,9 MB | Mở file, cho phép cài từ nguồn ngoài, rồi cài |
-| 🌐 **Trình duyệt** (Windows, macOS, Linux, điện thoại cùng Wi-Fi) | [Tải bộ chạy game (ZIP)](../../archive/refs/heads/main.zip) | Xem hướng dẫn ngay bên dưới |
+<table>
+  <tr>
+    <td width="30%" valign="top"><b>🎯 Mô phỏng tất định</b></td>
+    <td valign="top">Luật chơi chạy ở bước cố định <b>60 Hz</b>, dùng RNG có seed, <b>không chạm DOM hay Babylon</b>. Ranh giới này được canh tự động bằng một <code>tsconfig</code> riêng và một test ranh giới. Cùng một mô phỏng dùng cho trò chơi, test chạy không giao diện trên Node, bộ mô phỏng cân bằng độ khó và co-op mạng.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>📡 Co-op LAN không server</b></td>
+    <td valign="top">Tối đa 4 người qua <b>WebRTC DataChannel</b>. Thông tin kết nối (SDP) được nén còn khoảng <b>120 ký tự</b> để vừa một <b>mã QR</b>: quét là vào phòng, không cần server tín hiệu hay STUN. Máy chủ phòng giữ mô phỏng duy nhất và gửi <b>snapshot nén delta 30 lần mỗi giây</b>.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>💥 "Cảm giác đánh" điều khiển bằng dữ liệu</b></td>
+    <td valign="top">Mọi đòn đánh là dữ liệu: khung ra đòn, vùng trúng, khoảng hủy đòn, bộ đệm phím. <b>Dừng hình riêng từng thực thể</b>, rung camera tích lũy, số sát thương và vạch cảnh báo ba pha của quái đều phản ứng theo sự kiện, nên chỉnh nhịp trận đấu không phải sửa logic.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🔊 Âm thanh thủ tục, trộn thích ứng</b></td>
+    <td valign="top"><b>118 SFX tổng hợp hoàn toàn bằng code</b> (Python DSP, seed cố định, tự kiểm tra clip, tiếng tách, DC, chỗ nối vòng lặp). Âm giao diện tổng hợp lúc chạy bằng <b>Web Audio API</b>. Nhạc crossfade giữa các khu vực, tự hạ nhỏ ở cú kết liễu và khi hạ boss, bị lọc thông thấp kèm tiếng tim đập khi máu thấp. Tiếng vung kiếm đổi cao độ theo nhịp combo.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🧰 Pipeline asset tự động</b></td>
+    <td valign="top">Script Node (glTF-Transform, meshoptimizer) và Python (Pillow, numpy, scipy) chuẩn hóa model, gắn vũ khí, cắt animation, gộp atlas texture, đổi màu quái theo chương, xử lý texture VFX và ảnh giao diện.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>📦 Một mã nguồn, ba nền tảng</b></td>
+    <td valign="top"><b>PWA</b> chơi offline với service worker tự viết. <b>Electron</b> cho EXE portable trên Windows, <b>Capacitor</b> cho APK Android. Hỗ trợ bàn phím, chuột, cảm ứng và ba mức chất lượng đồ họa.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>✅ Chất lượng mã</b></td>
+    <td valign="top">TypeScript chế độ strict nhất (<code>exactOptionalPropertyTypes</code>, <code>noUncheckedIndexedAccess</code>), <b>653 test Vitest</b> trên 68 file, CI GitHub Actions kiểm kiểu, chạy test và build ở mỗi lần push.</td>
+  </tr>
+</table>
 
-Phiên bản hiện tại: [**v0.0.1**](../../releases/tag/v0.0.1). Mọi phiên bản nằm ở trang [Releases](../../releases).
+**Công nghệ sử dụng**
+
+<p>
+  <img alt="Babylon.js" src="https://img.shields.io/badge/Babylon.js-9-BB464B?style=flat-square&logo=babylondotjs&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" />
+  <img alt="Web Audio API" src="https://img.shields.io/badge/Web%20Audio-API-E8590C?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0zIDloNGw1LTR2MTRsLTUtNEgzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTUuNSA4LjVhNSA1IDAgMCAxIDAgN00xOC41IDUuNWE5IDkgMCAwIDEgMCAxMyIvPjwvc3ZnPg%3D%3D" />
+  <img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-DataChannel-333333?style=flat-square&logo=webrtc&logoColor=white" />
+  <img alt="PWA" src="https://img.shields.io/badge/PWA-offline-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
+  <img alt="Electron" src="https://img.shields.io/badge/Electron-Windows-47848F?style=flat-square&logo=electron&logoColor=white" />
+  <img alt="Capacitor" src="https://img.shields.io/badge/Capacitor-Android-119EFF?style=flat-square&logo=capacitor&logoColor=white" />
+  <img alt="Vitest" src="https://img.shields.io/badge/Vitest-653%20test-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-c%C3%B4ng%20c%E1%BB%A5%20asset-3776AB?style=flat-square&logo=python&logoColor=white" />
+</p>
+
+## 🧩 Kiến trúc
+
+Mọi thứ nhìn thấy và nghe thấy chỉ phản ứng theo sự kiện do mô phỏng phát ra. Làm co-op vì thế chỉ còn là gửi lệnh đi
+một chiều và gửi trạng thái về chiều kia.
+
+```mermaid
+flowchart LR
+  input["input/<br/>bàn phím, chuột, cảm ứng"] -->|InputCommand| sim
+  net["net/<br/>co-op WebRTC"] -->|InputCommand từ máy khác| sim
+  sim["sim/ + data/<br/>bước cố định 60 Hz<br/>RNG có seed, không DOM"] -->|SimEvent| bus((bus sự kiện))
+  bus --> render["render/<br/>scene Babylon"]
+  bus --> vfx["vfx/"]
+  bus --> audio["audio/"]
+  bus --> ui["ui/<br/>HUD HTML"]
+  sim -->|WorldSnapshot| net
+  meta["meta/<br/>lưu game, trang bị, ấn"] --> sim
+```
 
 <details>
-<summary><b>🔐 Mã kiểm tra SHA-256</b></summary>
+<summary><b>Cấu trúc thư mục</b></summary>
 <br/>
 
-| File | SHA-256 |
+| Thư mục | Nội dung |
 |---|---|
-| `DaNguyetSatThu-0.0.1-portable.exe` | `ebec43b439d75b5320fe6bb02b69469ab15bc3f974c37eca20f7ef85aa7445a5` |
-| `DaNguyetSatThu-Android.apk` | `2731e69810570bddf865fefb4c39c08fcf3b68ec1d1053089527d9720b8d0a33` |
+| `src/sim` | Luật chơi thuần: thực thể, chiến đấu, AI quái, điều phối lượt chơi |
+| `src/data` | Mọi con số chỉnh được: đòn đánh, quái, ân thưởng, ải, trang bị, cây ấn, lời truyện |
+| `src/render` | Scene Babylon, nhân vật, trộn animation, phòng đấu, trại lửa, viền mực |
+| `src/vfx`, `src/audio` | Hiệu ứng hình và âm thanh, chạy theo `SimEvent` |
+| `src/ui` | HUD, menu, các bảng ở trại, đa ngôn ngữ, hiệu ứng giao diện |
+| `src/input` | Gộp bàn phím, chuột, cảm ứng thành `InputCommand` cho từng người chơi |
+| `src/net` | Phiên co-op, nén SDP, snapshot delta, mã QR |
+| `src/meta` | File lưu, đồ rơi, rương, tiến trình |
+| `src/game` | Ghép các tầng, vòng lặp chính, chế độ tự đánh |
+| `public/assets` | Model, nhạc, SFX, texture, tranh truyện, ảnh giao diện |
+| `tools/` | Pipeline asset và bộ mô phỏng cân bằng |
+| `sandbox/` | Trang thử độc lập cho VFX, HUD, trại lửa, co-op, xem model |
+| `electron/`, `android/` | Vỏ đóng gói Windows và Android |
 
-Kiểm tra trên Windows: mở PowerShell trong thư mục chứa file, gõ `Get-FileHash <tên file>` rồi so với bảng trên.
-
-</details>
-
-### 🌐 Chơi trên trình duyệt (không cần biết code)
-
-Game chưa có bản chơi online. Bạn chạy game ngay trên máy mình theo các bước sau, chỉ cần làm một lần:
-
-1. **Cài Node.js.** Vào [nodejs.org](https://nodejs.org), tải bản **LTS** rồi cài như phần mềm bình thường (bấm Next đến hết).
-2. **Tải game.** Bấm [Tải bộ chạy game (ZIP)](../../archive/refs/heads/main.zip), rồi **giải nén** file vừa tải. Đừng chạy thẳng trong file ZIP.
-3. **Mở game.** Trong thư mục vừa giải nén:
-   - **Windows**: bấm đúp `play.bat`. Nếu Windows báo *"Windows protected your PC"*, chọn **More info → Run anyway**.
-   - **macOS**: bấm chuột phải vào `play.command`, chọn **Open**. Nếu báo không chạy được, mở Terminal gõ `chmod +x ` (có dấu cách), kéo file `play.command` vào cửa sổ Terminal rồi Enter.
-   - **Linux**: mở Terminal trong thư mục đó, gõ `bash play.command`.
-4. **Chờ lần đầu.** Một cửa sổ chữ đen hiện ra, tự tải thư viện (khoảng 800 MB, cần mạng) và dựng game, mất vài phút.
-   Xong là trình duyệt tự mở game. Nên dùng **Chrome** hoặc **Edge**.
-5. **Chơi.** Giữ cửa sổ chữ đen mở trong lúc chơi. Muốn tắt game thì đóng cửa sổ đó.
-
-**Lần sau** chỉ cần bấm đúp lại `play.bat` (hoặc `play.command`). Không phải tải lại thư viện nên mở nhanh hơn nhiều.
-
-<details>
-<summary><b>📱 Chơi trên điện thoại, máy tính bảng</b></summary>
-<br/>
-
-1. Chạy game trên máy tính như các bước trên. Điện thoại và máy tính phải **cùng một mạng Wi-Fi**.
-2. Trong cửa sổ chữ đen, tìm dòng `Network:`, ví dụ `http://192.168.1.5:4173/`.
-3. Mở địa chỉ đó bằng Chrome (Android) hoặc Safari (iPhone, iPad).
-4. Nếu Windows hỏi có cho Node.js truy cập mạng không, chọn **Allow access**. Nếu không, điện thoại sẽ không vào được.
+Tài liệu chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 </details>
 
-<details>
-<summary><b>🛠️ Gặp lỗi?</b></summary>
-<br/>
+## 🎮 Điều khiển
 
-| Hiện tượng | Cách xử lý |
-|---|---|
-| Cửa sổ báo *"Chưa có Node.js"* | Cài Node.js ở bước 1, tắt cửa sổ rồi chạy lại `play.bat` |
-| Báo lỗi lúc tải thư viện | Kiểm tra mạng, xóa thư mục `node_modules` trong thư mục game (nếu có) rồi chạy lại |
-| Trình duyệt không tự mở | Copy địa chỉ dòng `Local:` (ví dụ `http://localhost:4173/`) dán vào trình duyệt |
-| Mở lại game mà mất tiến độ | Game lưu theo địa chỉ trong trình duyệt. Nếu cổng 4173 bận, game chạy ở cổng khác (4174, 4175...) và đó là bản lưu riêng. Tắt các cửa sổ game cũ rồi mở lại, hoặc dùng **Cài đặt → File lưu → Xuất / Nhập** để chuyển tiến độ |
-| Game giật, chậm | Vào **Cài đặt → Đồ họa** và hạ mức chất lượng |
+| Hành động | Bàn phím, chuột | Cảm ứng |
+|---|:---:|:---:|
+| Di chuyển | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> hoặc phím mũi tên | Cần ảo bên trái |
+| Đánh thường (giữ để đánh liên tục) | Chuột trái | Nút đánh |
+| Lướt | <kbd>Space</kbd> | Nút lướt |
+| Kỹ năng | <kbd>Q</kbd> <kbd>E</kbd> <kbd>R</kbd> | Nút kỹ năng |
+| Chiêu cuối Huyết Nguyệt Thực | <kbd>F</kbd> | Nút chiêu cuối |
+| Xem ân thưởng đã nhặt | <kbd>Tab</kbd> | |
+| Tự đánh (mở ở ải đã qua) | <kbd>T</kbd> | Nút Tự đánh |
+| Tạm dừng, cài đặt | <kbd>Esc</kbd> | Nút tạm dừng |
+| Ở trại: Trang bị, Nguyệt Ấn, Rương, Codex, Xuất chinh | <kbd>C</kbd> <kbd>N</kbd> <kbd>B</kbd> <kbd>J</kbd> <kbd>F</kbd> | Chạm nút |
 
-</details>
-
-<details>
-<summary><b>⌨️ Điều khiển</b></summary>
-<br/>
-
-| Việc | Bàn phím, chuột | Cảm ứng |
-|---|---|---|
-| Di chuyển | WASD hoặc phím mũi tên | Cần ảo bên trái |
-| Đánh thường | Chuột trái (giữ để đánh liên tục) | Nút đánh |
-| Lướt | Space | Nút lướt |
-| Kỹ năng | Q, E, R | Nút kỹ năng |
-| Chiêu cuối | F | Nút chiêu cuối |
-| Xem ân thưởng đã nhặt | Tab | |
-| Tự đánh (mở ở ải đã qua) | T | Nút Tự đánh |
-| Tạm dừng, cài đặt | Esc | Nút tạm dừng |
-| Ở trại: Trang bị, Nguyệt Ấn, Rương, Codex, Xuất chinh | C, N, B, J, F | Chạm nút |
-
-</details>
-
-## 💻 Chạy từ mã nguồn
+## 💻 Dành cho lập trình viên
 
 Cần Node 22 trở lên.
 
 ```bash
+git clone https://github.com/leepluss/DaNguyetSatThu.git
+cd DaNguyetSatThu
 npm install
 npm run dev          # http://localhost:5173
 ```
-
-<details>
-<summary><b>Tất cả lệnh</b></summary>
-<br/>
 
 | Lệnh | Việc |
 |---|---|
@@ -352,49 +325,28 @@ npm run dev          # http://localhost:5173
 
 Tham số URL: `?seed=123` cố định bố cục, `?run` bỏ qua trại lửa, `?trial` mở sân thử chiến đấu, `?debug` bật bảng chỉnh.
 
-</details>
+## 📄 Giấy phép và ghi công
 
-## 📜 Tài nguyên và giấy phép
-
-- **Mã nguồn**: [MIT](LICENSE).
+- **Mã nguồn**: giấy phép [MIT](LICENSE).
 - **Model và nhạc nền**: tài nguyên CC0 của KayKit (Kay Lousberg), Quaternius, Tennessippi, cộng đồng Meshy và các tác giả trên OpenGameArt.
 - **SFX**: tự tổng hợp bằng code trong [`tools/sfx/`](tools/sfx/README.md).
 - **Tranh truyện, ảnh Codex, ảnh giao diện, texture VFX**: tạo riêng cho dự án bằng GPT Image (OpenAI), xử lý bằng script trong `tools/`.
 
 Danh sách đầy đủ kèm tác giả, đường dẫn gốc và giấy phép từng file: [docs/ASSET_CREDITS.md](docs/ASSET_CREDITS.md).
 
----
+## 👤 Tác giả
 
-## English
+<table>
+  <tr>
+    <td>
+      <b>Lê Văn Phú</b> · Game Developer<br/>
+      <sub>Thiết kế gameplay, lập trình, âm thanh và pipeline asset</sub><br/>
+      <a href="https://github.com/leepluss">github.com/leepluss</a>
+    </td>
+  </tr>
+</table>
 
-**Dạ Nguyệt Sát Thủ** (*Night Moon Assassin*) is a top-down action roguelite built with **Babylon.js 9** and **TypeScript**.
-It runs in the browser as an offline PWA and ships as a portable Windows EXE (Electron) and an Android APK (Capacitor).
-It is a solo project covering the whole pipeline: gameplay design, engine and UI programming, sound design, asset tooling,
-automated testing and packaging.
-
-**Engineering highlights**
-
-- **Deterministic simulation.** Fixed 60 Hz step, seeded RNG, no DOM or rendering imports (enforced by a dedicated tsconfig and a boundary test). The same sim powers the game, headless tests, a balance simulator and networking.
-- **Serverless LAN co-op.** Up to 4 players over WebRTC DataChannel. The SDP is compressed to about 120 characters so it fits in a QR code, with no signaling server or STUN. Host-authoritative, with delta-compressed snapshots at 30 Hz.
-- **Data-driven game feel.** Moves are data: active frames, hit shapes, cancel windows, input buffering. Per-entity hitstop, accumulated camera shake and three-phase enemy telegraphs all react to sim events.
-- **Procedural audio.** 118 SFX synthesized in Python DSP with fixed seeds and automatic QA. UI sounds are synthesized at runtime with the Web Audio API. An adaptive mix crossfades music, ducks on big kills and adds a low-pass filter plus a heartbeat at low health. Swing pitch follows the combo.
-- **Quality.** Strictest TypeScript settings, 648 Vitest tests in 67 files, and GitHub Actions CI on every push.
-
-**Content:** 3 chapters, 9 stages of 10 rooms, 20 enemy types, 3 two-phase bosses, in-run boons, 6 gear slots with 5 rarities, a 17-node sigil tree, 21 memory fragments and 20 post-game depth levels.
-
-```bash
-npm install
-npm run dev      # http://localhost:5173
-npm test
-```
-
-Download v0.0.1: [Windows EXE](../../releases/download/v0.0.1/DaNguyetSatThu-0.0.1-portable.exe) (125 MB) · [Android APK](../../releases/download/v0.0.1/DaNguyetSatThu-Android.apk) (29.9 MB) · [all releases](../../releases).
-
-**Play in the browser without coding:** install [Node.js](https://nodejs.org) LTS, download the [ZIP](../../archive/refs/heads/main.zip) and extract it, then double-click `play.bat` (Windows) or `play.command` (macOS; on Linux run `bash play.command`). The first run downloads libraries and builds the game, which takes a few minutes. Your browser then opens the game. Keep the console window open while playing. Phones on the same Wi-Fi can open the `Network:` address it prints. Code is MIT-licensed. Asset sources are listed in [docs/ASSET_CREDITS.md](docs/ASSET_CREDITS.md).
-
----
-
-<p align="center">
-  <b>Lê Văn Phú</b> · Game Developer<br/>
-  <sub>Thiết kế, lập trình và âm thanh · Design, programming and audio</sub>
-</p>
+<div align="center">
+<br/>
+<sub>Nếu thấy dự án thú vị, hãy để lại một ⭐ cho repo.</sub>
+</div>
