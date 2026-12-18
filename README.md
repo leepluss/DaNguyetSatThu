@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest/download/DaNguyetSatThu-Windows.exe"><b>🪟 Tải cho Windows</b></a> &nbsp;·&nbsp;
-  <a href="../../releases/latest/download/DaNguyetSatThu-Android.apk"><b>🤖 Tải cho Android</b></a> &nbsp;·&nbsp;
+  <a href="../../releases/download/v0.0.1/DaNguyetSatThu-0.0.1-portable.exe"><b>🪟 Tải cho Windows</b></a> &nbsp;·&nbsp;
+  <a href="../../releases/download/v0.0.1/DaNguyetSatThu-Android.apk"><b>🤖 Tải cho Android</b></a> &nbsp;·&nbsp;
   <a href="docs/media/gameplay.mp4"><b>🎬 Xem clip 42 giây</b></a> &nbsp;·&nbsp;
   <a href="#-điểm-nhấn-kỹ-thuật"><b>🧠 Điểm nhấn kỹ thuật</b></a> &nbsp;·&nbsp;
   <a href="#english"><b>🌐 English</b></a>
@@ -248,11 +248,24 @@ Tài liệu chi tiết: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 | Nền tảng | Tải về | Cách chơi |
 |---|---|---|
-| 🪟 **Windows 10/11** | [**DaNguyetSatThu-Windows.exe**](../../releases/latest/download/DaNguyetSatThu-Windows.exe) · 125 MB | Bấm đúp để chạy, không cần cài. Nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway** |
-| 🤖 **Android** | [**DaNguyetSatThu-Android.apk**](../../releases/latest/download/DaNguyetSatThu-Android.apk) · 30 MB | Mở file, cho phép cài từ nguồn ngoài, rồi cài |
+| 🪟 **Windows 10/11** | [**DaNguyetSatThu-0.0.1-portable.exe**](../../releases/download/v0.0.1/DaNguyetSatThu-0.0.1-portable.exe) · 125 MB | Bấm đúp để chạy, không cần cài. Nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway** |
+| 🤖 **Android 8.0+** | [**DaNguyetSatThu-Android.apk**](../../releases/download/v0.0.1/DaNguyetSatThu-Android.apk) · 29,9 MB | Mở file, cho phép cài từ nguồn ngoài, rồi cài |
 | 🌐 **Trình duyệt** (Windows, macOS, Linux, điện thoại cùng Wi-Fi) | [Tải bộ chạy game (ZIP)](../../archive/refs/heads/main.zip) | Xem hướng dẫn ngay bên dưới |
 
-Các phiên bản cũ hơn nằm ở trang [Releases](../../releases).
+Phiên bản hiện tại: [**v0.0.1**](../../releases/tag/v0.0.1). Mọi phiên bản nằm ở trang [Releases](../../releases).
+
+<details>
+<summary><b>🔐 Mã kiểm tra SHA-256</b></summary>
+<br/>
+
+| File | SHA-256 |
+|---|---|
+| `DaNguyetSatThu-0.0.1-portable.exe` | `ebec43b439d75b5320fe6bb02b69469ab15bc3f974c37eca20f7ef85aa7445a5` |
+| `DaNguyetSatThu-Android.apk` | `2731e69810570bddf865fefb4c39c08fcf3b68ec1d1053089527d9720b8d0a33` |
+
+Kiểm tra trên Windows: mở PowerShell trong thư mục chứa file, gõ `Get-FileHash <tên file>` rồi so với bảng trên.
+
+</details>
 
 ### 🌐 Chơi trên trình duyệt (không cần biết code)
 
@@ -375,7 +388,7 @@ npm run dev      # http://localhost:5173
 npm test
 ```
 
-Download: [Windows EXE](../../releases/latest/download/DaNguyetSatThu-Windows.exe) · [Android APK](../../releases/latest/download/DaNguyetSatThu-Android.apk) · [all releases](../../releases).
+Download v0.0.1: [Windows EXE](../../releases/download/v0.0.1/DaNguyetSatThu-0.0.1-portable.exe) (125 MB) · [Android APK](../../releases/download/v0.0.1/DaNguyetSatThu-Android.apk) (29.9 MB) · [all releases](../../releases).
 
 **Play in the browser without coding:** install [Node.js](https://nodejs.org) LTS, download the [ZIP](../../archive/refs/heads/main.zip) and extract it, then double-click `play.bat` (Windows) or `play.command` (macOS; on Linux run `bash play.command`). The first run downloads libraries and builds the game, which takes a few minutes. Your browser then opens the game. Keep the console window open while playing. Phones on the same Wi-Fi can open the `Network:` address it prints. Code is MIT-licensed. Asset sources are listed in [docs/ASSET_CREDITS.md](docs/ASSET_CREDITS.md).
 
