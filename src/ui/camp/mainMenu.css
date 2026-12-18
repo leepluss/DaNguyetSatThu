@@ -1,0 +1,169 @@
+.nst-mm {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: calc(var(--safe-t) + 10px) calc(var(--safe-r) + 10px) calc(var(--safe-b) + 28px) calc(var(--safe-l) + max(24px, 6vw));
+  overflow: hidden;
+  pointer-events: auto;
+  background: #070204;
+}
+.nst-mm.on { display: flex; animation: nst-mm-in 1.1s ease-out; }
+.nst-mm.out { animation: nst-mm-out 0.5s ease-in forwards; pointer-events: none; }
+@keyframes nst-mm-in { from { opacity: 0; } }
+@keyframes nst-mm-out { to { opacity: 0; transform: scale(1.03); filter: blur(3px); } }
+html.nst-camp-menu .nst-camp-shell,
+html.nst-camp-menu .nst-camp-fire { opacity: 0; pointer-events: none !important; }
+.nst-camp-shell, .nst-camp-fire { transition: opacity 0.5s ease; }
+
+.nst-mm-sky { position: absolute; inset: 0; pointer-events: none; }
+.nst-mm-art {
+  position: absolute;
+  inset: -4%;
+  background: #070204 62% 30% / cover no-repeat;
+  filter: contrast(1.08) saturate(1.1) brightness(0.92);
+  transform-origin: 60% 30%;
+  opacity: 0;
+  transition: opacity var(--mm-fade, 1.8s) ease-in-out;
+  animation: nst-mm-pan 34s ease-in-out infinite alternate;
+}
+.nst-mm-art.on { opacity: 1; }
+.nst-mm-art + .nst-mm-art { animation-delay: -17s; }
+@keyframes nst-mm-pan { from { transform: scale(1.02) translate(0, 0); } to { transform: scale(1.1) translate(-1.5%, 1%); } }
+.nst-mm-glow {
+  position: absolute;
+  left: 55%;
+  top: -6%;
+  width: 36vw;
+  height: 36vw;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ff2a4055 0%, #c0142c33 35%, transparent 68%);
+  mix-blend-mode: screen;
+  animation: nst-mm-throb 6s ease-in-out infinite alternate;
+}
+@keyframes nst-mm-throb { from { opacity: 0.55; transform: scale(0.95); } to { opacity: 1; transform: scale(1.08); } }
+.nst-mm-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #070204f2 0%, #070204d0 24%, #07020480 42%, transparent 64%),
+    linear-gradient(0deg, #070204e6 0%, transparent 34%),
+    linear-gradient(180deg, #07020499 0%, transparent 22%),
+    radial-gradient(ellipse 120% 90% at 60% 40%, transparent 55%, #070204b3 100%);
+}
+.nst-mm-fog {
+  position: absolute;
+  left: -20%;
+  right: -20%;
+  bottom: -8%;
+  height: 46%;
+  background: radial-gradient(ellipse 40% 60% at 25% 80%, #5a101c66, transparent 70%), radial-gradient(ellipse 45% 55% at 70% 90%, #2a080f80, transparent 70%);
+  filter: blur(14px);
+  animation: nst-mm-fog 18s ease-in-out infinite alternate;
+}
+.nst-mm-fog.b { bottom: auto; top: 30%; height: 40%; opacity: 0.55; background: radial-gradient(ellipse 35% 50% at 60% 50%, #b8a8ae22, transparent 70%), radial-gradient(ellipse 30% 40% at 20% 40%, #ffffff12, transparent 70%); animation-duration: 26s; animation-direction: alternate-reverse; }
+@keyframes nst-mm-fog { from { transform: translateX(-4%); } to { transform: translateX(6%); } }
+.nst-mm-ember {
+  position: absolute;
+  bottom: -12px;
+  left: var(--x);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: #ffb08a;
+  box-shadow: 0 0 6px 2px #ff4a2a;
+  opacity: 0;
+  animation: nst-mm-ember var(--d) linear var(--w) infinite;
+}
+@keyframes nst-mm-ember {
+  0% { transform: translate(0, 0); opacity: 0; }
+  12% { opacity: 0.9; }
+  100% { transform: translate(var(--dx), -92vh); opacity: 0; }
+}
+
+.nst-mm-center { position: relative; display: flex; flex-direction: column; align-items: center; gap: clamp(16px, 4.5vh, 38px); width: min(440px, 46vw); }
+.nst-mm-logo { display: flex; flex-direction: column; align-items: center; gap: 2px; animation: nst-mm-rise 1.2s cubic-bezier(0.2, 0.8, 0.2, 1); }
+@keyframes nst-mm-rise { from { opacity: 0; transform: translateY(-16px); } }
+.nst-mm-emblem > .nst-wseal { --sz: clamp(54px, 12vh, 96px); box-shadow: 0 0 0 3px #250509, 0 0 0 5px #e8687a88, 0 0 44px #ff2a40aa; animation: nst-mm-pulse 3.4s ease-in-out infinite; }
+@keyframes nst-mm-pulse { 50% { box-shadow: 0 0 0 3px #250509, 0 0 0 5px #ffb0b8aa, 0 0 70px #ff2a40dd; } }
+.nst-mm-title { position: relative; margin: 8px 0 0; display: flex; flex-direction: column; align-items: center; line-height: 0.95; font-family: var(--title); font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; text-align: center; white-space: nowrap; }
+.nst-mm-title .a {
+  font-size: clamp(32px, 9vh, 74px);
+  padding: 0.16em 0.04em 0.02em;
+  background: linear-gradient(180deg, #fff4ec 0%, #ffd2c8 34%, #ee3a52 68%, #7a0b1e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 3px 0 #1a0206) drop-shadow(0 0 20px #ff2a4077);
+}
+.nst-mm-title .b { margin: 8px -0.36em 0 0; font-size: clamp(17px, 4.6vh, 38px); letter-spacing: 0.36em; color: #f3cf8a; text-shadow: 0 2px 0 #1a0206, 0 0 16px #e9b65a77; }
+.nst-mm-title::after { content: ""; display: block; width: 118%; height: 10px; margin-top: 8px; background: radial-gradient(ellipse 50% 50% at 50% 50%, #c0142ccc 0%, #c0142c55 45%, transparent 72%); filter: blur(1px); }
+.nst-mm-tag { display: flex; align-items: center; gap: 12px; margin-top: 4px; font: italic 500 clamp(11px, 2vh, 14px)/1.2 var(--body); letter-spacing: 0.06em; color: #ecd2d5; text-shadow: 0 1px 2px #000; white-space: nowrap; }
+.nst-mm-tag i { width: clamp(24px, 5vw, 56px); height: 1px; background: linear-gradient(90deg, transparent, #c9a46a); }
+.nst-mm-tag i:last-child { background: linear-gradient(90deg, #c9a46a, transparent); }
+
+.nst-mm-menu { display: flex; flex-direction: column; align-items: stretch; gap: 10px; width: min(300px, 40vw); animation: nst-mm-rise 1.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.nst-mm-btn {
+  --rim: #f4e6e8;
+  position: relative;
+  isolation: isolate;
+  height: 46px;
+  padding: 0 28px;
+  border: 0;
+  background: var(--rim);
+  clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 50%, calc(100% - 16px) 100%, 16px 100%, 0 50%);
+  font: 800 17px/1 var(--title);
+  letter-spacing: 0.06em;
+  color: #fff;
+  text-shadow: 0 1px 2px #000;
+  cursor: pointer;
+  transition: transform 0.14s, filter 0.14s;
+}
+.nst-mm-btn::before {
+  content: "";
+  position: absolute;
+  inset: 2px 2.5px;
+  z-index: -1;
+  clip-path: polygon(15px 0, calc(100% - 15px) 0, 100% 50%, calc(100% - 15px) 100%, 15px 100%, 0 50%);
+  background: linear-gradient(180deg, #3a1018f2, #1c070cf2);
+}
+.nst-mm-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--rim);
+  clip-path: polygon(12px 50%, 9px calc(50% - 3px), 6px 50%, 9px calc(50% + 3px), 12px 50%, calc(100% - 12px) 50%, calc(100% - 9px) calc(50% - 3px), calc(100% - 6px) 50%, calc(100% - 9px) calc(50% + 3px), calc(100% - 12px) 50%);
+}
+.nst-mm-btn.main { --rim: #ffd0c8; height: 56px; font-size: 21px; animation: nst-mm-glow 2.6s ease-in-out infinite; }
+.nst-mm-btn.main::before { background: linear-gradient(180deg, #d42840, #8a0c20 60%, #5a0614); }
+.nst-mm-btn:hover, .nst-mm-btn:focus-visible { --rim: #f3cf8a; transform: scale(1.04); filter: brightness(1.15) drop-shadow(0 0 10px #ff2a40aa); outline: none; }
+.nst-mm-btn:active { transform: scale(0.97); }
+@keyframes nst-mm-glow { 50% { filter: brightness(1.12) drop-shadow(0 0 14px #ff2a40cc); } }
+.nst-mm-foot { position: absolute; left: calc(var(--safe-l) + max(24px, 6vw)); width: min(440px, 46vw); bottom: calc(var(--safe-b) + 12px); text-align: center; font: 600 12px/1 var(--body); letter-spacing: 0.08em; color: #c4b2b6aa; animation: nst-mm-blink 2.4s ease-in-out infinite; }
+@keyframes nst-mm-blink { 50% { opacity: 0.35; } }
+html.nst-touch .nst-mm-foot { display: none; }
+
+@media (max-height: 460px) {
+  .nst-mm-center { gap: 10px; }
+  .nst-mm-tag { display: none; }
+  .nst-mm-emblem { display: none; }
+  .nst-mm-title::after { margin-top: 4px; height: 6px; }
+  .nst-mm-menu { gap: 7px; }
+  .nst-mm-btn { height: 38px; font-size: 15px; }
+  .nst-mm-btn.main { height: 46px; font-size: 18px; }
+}
+@media (max-aspect-ratio: 4/3) {
+  .nst-mm { align-items: center; padding-left: calc(var(--safe-l) + 10px); }
+  .nst-mm-center { width: min(440px, 92vw); }
+  .nst-mm-menu { width: min(300px, 72vw); }
+  .nst-mm-foot { left: 0; right: 0; width: auto; }
+  .nst-mm-shade { background: linear-gradient(0deg, #070204f0 0%, #070204a0 45%, #07020466 100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nst-mm-art, .nst-mm-glow, .nst-mm-fog { animation: none; }
+  .nst-mm-ember { display: none; }
+}

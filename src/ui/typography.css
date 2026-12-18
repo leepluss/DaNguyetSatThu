@@ -1,0 +1,175 @@
+:root {
+  --font-hand: "Shantell Sans Variable", "Be Vietnam Pro", "Arial Black", system-ui, sans-serif;
+  --font-text: "Be Vietnam Pro", system-ui, "Segoe UI", Roboto, sans-serif;
+  --title: var(--font-hand);
+  --num: var(--font-hand);
+  --body: var(--font-text);
+  --ink-stroke: 0.2em;
+  --ink-drop: 0 0.08em 0 #000;
+  --bronze: #b8925e;
+  --bronze-hi: #e6c58e;
+  --moon: #ecd9a8;
+  --text-dim: #c4b2b6;
+  --frame:
+    inset 0 1px 0 #ffffff14,
+    inset 0 0 0 1px #c9a46a70,
+    inset 0 0 0 3px #0d0407d9,
+    inset 0 0 0 4px #b3122a38,
+    0 0 0 1px #000000d9,
+    0 12px 30px #000000a6,
+    0 0 26px #5c091430;
+  --frame-hi:
+    inset 0 1px 0 #ffffff1c,
+    inset 0 0 0 1px #e6c58eb3,
+    inset 0 0 0 3px #0d0407d9,
+    inset 0 0 0 4px #e0384a4d,
+    0 0 0 1px #000000d9,
+    0 12px 30px #000000a6,
+    0 0 22px #b3122a40;
+  --panel-bg:
+    radial-gradient(120% 55% at 50% 0%, #b3122a29, transparent 62%),
+    linear-gradient(180deg, #211117f5 0%, #180b11f5 50%, #12080cf7 100%);
+  --well-bg: linear-gradient(180deg, #0a0306d1, #150a0fd1);
+  --well: inset 0 2px 6px #000000b3, inset 0 0 0 1px #00000099, 0 1px 0 #ffffff0d;  --orn:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M1.5 19V7.5Q1.5 1.5 7.5 1.5H19' fill='none' stroke='%23d6b47e' stroke-opacity='.75' stroke-width='1.3'/%3E%3Cpath d='M6 3.2 8.8 6 6 8.8 3.2 6Z' fill='%23d6b47e' fill-opacity='.85'/%3E%3C/svg%3E") left 3px top 3px / 16px 16px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg transform='matrix(-1 0 0 1 20 0)'%3E%3Cpath d='M1.5 19V7.5Q1.5 1.5 7.5 1.5H19' fill='none' stroke='%23d6b47e' stroke-opacity='.75' stroke-width='1.3'/%3E%3Cpath d='M6 3.2 8.8 6 6 8.8 3.2 6Z' fill='%23d6b47e' fill-opacity='.85'/%3E%3C/g%3E%3C/svg%3E") right 3px top 3px / 16px 16px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg transform='matrix(1 0 0 -1 0 20)'%3E%3Cpath d='M1.5 19V7.5Q1.5 1.5 7.5 1.5H19' fill='none' stroke='%23d6b47e' stroke-opacity='.75' stroke-width='1.3'/%3E%3Cpath d='M6 3.2 8.8 6 6 8.8 3.2 6Z' fill='%23d6b47e' fill-opacity='.85'/%3E%3C/g%3E%3C/svg%3E") left 3px bottom 3px / 16px 16px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg transform='matrix(-1 0 0 -1 20 20)'%3E%3Cpath d='M1.5 19V7.5Q1.5 1.5 7.5 1.5H19' fill='none' stroke='%23d6b47e' stroke-opacity='.75' stroke-width='1.3'/%3E%3Cpath d='M6 3.2 8.8 6 6 8.8 3.2 6Z' fill='%23d6b47e' fill-opacity='.85'/%3E%3C/g%3E%3C/svg%3E") right 3px bottom 3px / 16px 16px no-repeat;
+  --btn-main-bg: linear-gradient(180deg, #dc354b 0%, #aa152d 52%, #7d0c1f 100%);
+  --btn-main-hover: linear-gradient(180deg, #ea4359 0%, #bd1a33 52%, #8a0f23 100%);
+  --btn-main:
+    inset 0 1px 0 #ffc6cc70,
+    inset 0 0 0 1.5px #3d0710,
+    inset 0 0 0 3px #e6c58e80,
+    0 0 16px #b3122a47,
+    0 4px 12px #000000b8;
+  --btn-iron-bg: linear-gradient(180deg, #4a2530 0%, #321820 55%, #261219 100%);
+  --btn-iron-hover: linear-gradient(180deg, #5c2e3b 0%, #3e1e28 55%, #2e1620 100%);
+  --btn-iron:
+    inset 0 1px 0 #ffffff1f,
+    inset 0 0 0 1px #0a0306,
+    inset 0 0 0 2px #c9a46a5e,
+    0 3px 10px #000000a6;
+  --btn-danger-bg: linear-gradient(180deg, #5a1424, #380915);
+  --btn-danger: inset 0 0 0 1px #1a0508, inset 0 0 0 2px #ff8b97cc, 0 3px 10px #000000a6;  --sel-bg: linear-gradient(180deg, #f1d9a2 0%, #c99f5f 58%, #a07840 100%);
+  --sel-ink: #24180a;
+  --sel: inset 0 1px 0 #fff4d6aa, inset 0 0 0 1px #5a3f1a, 0 0 10px #e6c58e40;
+  --r-common: #bfc3cc;
+  --r-fine: #77d67f;
+  --r-rare: #5cb8ff;
+  --r-epic: #c58dff;
+  --r-legend: #ffb440;
+  font-variation-settings: "INFM" 70;
+}
+
+.nst-bseal {
+  --sz: 40px;
+  --gl: #ffffff;
+  --glow: #ff4d5e;
+  position: relative;
+  flex: none;
+  width: var(--sz);
+  height: var(--sz);
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  box-sizing: border-box;
+  vertical-align: middle;
+  color: var(--gl);
+  background:
+    radial-gradient(circle at 50% 42%, #c8183466 0%, transparent 62%),
+    radial-gradient(circle at 50% 45%, #a3122a 0%, #740a1b 52%, #3c040d 100%);
+  box-shadow:
+    0 0 0 max(1.5px, calc(var(--sz) * 0.045)) #ff9a9a,
+    0 0 0 max(2.5px, calc(var(--sz) * 0.085)) #250509,
+    0 0 calc(var(--sz) * 0.32) #ff2a4059,
+    inset 0 0 calc(var(--sz) * 0.22) #1a0206b3;
+}
+.nst-bseal svg {
+  width: 58%;
+  height: 58%;
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 0 1.5px var(--glow)) drop-shadow(0 0 calc(var(--sz) * 0.1) color-mix(in srgb, var(--glow) 70%, transparent));
+}
+.nst-bseal.gold { --gl: #ffe2a0; --glow: #ffb440; }
+.nst-bseal.crystal { --gl: #d8f6ff; --glow: #5cc8ff; }
+.nst-bseal.shard { --gl: #ffd6da; --glow: #ff5a6a; }
+.nst-bseal.dim { filter: saturate(0.25) brightness(0.65); }
+
+.nst-ftip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 60;
+  width: max-content;
+  max-width: min(280px, 80vw);
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #2a1118f7, #160a0ef9);
+  box-shadow: inset 0 0 0 1px #c9a46a8c, 0 8px 20px #000000d9;
+  font: 400 12.5px/1.4 var(--body);
+  color: #ece4d4;
+  text-align: left;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.12s, visibility 0.12s;
+}
+.nst-ftip.on { opacity: 1; visibility: visible; }
+.nst-ftip b { display: block; margin-bottom: 2px; font: 800 14px/1.25 var(--title); color: #ffd27a; letter-spacing: 0.02em; }
+.nst-ftip .hp { font: 700 13px/1.3 var(--num); color: #ff9aa5; }
+.nst-ftip table { border-collapse: collapse; margin-top: 2px; }
+.nst-ftip td { padding: 1px 0; font: 600 12.5px/1.45 var(--body); }
+.nst-ftip td + td { padding-left: 18px; text-align: right; font-family: var(--num); color: #fff; }
+.nst-ftip td i { display: inline-block; width: 8px; height: 8px; margin-right: 7px; border-radius: 50%; background: var(--c); box-shadow: 0 0 5px var(--c); }
+
+.nst-banner-title,
+.nst-banner-sub,
+.nst-modal-title,
+.nst-combo-label,
+.nst-combo-tier,
+.nst-combo-mult,
+.nst-intro-name,
+.nst-boss-head,
+.nst-reward-title,
+.nst-result-title,
+.nst-camp-hero,
+.nst-camp-power,
+.nst-camp-title,
+.nst-camp-rbtn-label,
+.nst-npc-name,
+.nst-eq-title,
+.nst-story-title,
+.nst-coop-down-title,
+.nst-coop-nametag,
+.nst-coop-ring-name,
+.nst-coop-mate-name,
+.nst-ink {
+  -webkit-text-stroke: var(--ink-stroke) #000;
+  paint-order: stroke fill;
+}
+
+.nst-wseal {
+  --s: var(--sz, 40px);
+  position: relative;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 38%, #e02a44 0%, #b0132c 46%, #780a1d 78%, #4a0612 100%);
+  box-shadow: 0 0 0 1px #2a0409, 0 2px 6px #000b, 0 0 calc(var(--s) * 0.3) #e0203a55;
+  vertical-align: middle;
+}
+.nst-wseal img { width: 100%; height: 100%; display: block; filter: drop-shadow(0 0 1px #fff8) drop-shadow(0 0 calc(var(--s) * 0.06) #ffd6dc66); }
+.nst-wseal.dim { filter: saturate(0.2) brightness(0.62); }
+.nst-wseal.ok { background: radial-gradient(circle at 50% 38%, #3aa860, #1d6b38 55%, #0c3a1c); box-shadow: 0 0 0 1px #04160a, 0 2px 6px #000b, 0 0 calc(var(--s) * 0.3) #4cd07a55; }
+.nst-wseal.sm { box-shadow: inset 0 0 0 1.5px #ffd6dcb3, inset 0 0 0 3px #4a061266, 0 1px 4px #000b, 0 0 calc(var(--s) * 0.35) #e0203a55; }
+.nst-wseal.sm img { width: 70%; height: 70%; filter: drop-shadow(0 0 0.5px #fff) drop-shadow(0 1px 1px #3a0410); }
+.nst-wseal.res { --rc: #e9b65a; background: radial-gradient(circle at 50% 38%, #3a1420 0%, #1d0910 62%, #0e0407 100%); box-shadow: inset 0 0 0 1.5px var(--rc), inset 0 0 calc(var(--s) * 0.25) color-mix(in srgb, var(--rc) 30%, transparent), 0 1px 4px #000b, 0 0 calc(var(--s) * 0.28) color-mix(in srgb, var(--rc) 35%, transparent); }
+.nst-wseal.res img { width: 100%; height: 100%; filter: drop-shadow(0 1px 1px #000c); }
+.nst-wseal.res-crystal { --rc: #6fd3ff; }
+.nst-wseal.res-shard { --rc: #ff5a6e; }.nst-wseal.res-shard img { transform: scale(0.84); filter: drop-shadow(0 0 0.6px #ffd6dc) drop-shadow(0 0 2px #ff8a9a99) drop-shadow(0 1px 1px #000c); }
+.nst-wseal.res-crystal img { transform: scale(0.9); }

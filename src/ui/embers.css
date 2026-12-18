@@ -1,0 +1,62 @@
+.nst-embers-host { isolation: isolate; }
+.nst-embers {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.nst-embers i {
+  position: absolute;
+  left: var(--x);
+  bottom: -12px;
+  width: var(--z);
+  height: var(--z);
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3d6 0 18%, var(--c) 45%, transparent 72%);
+  box-shadow: 0 0 6px var(--c), 0 0 12px color-mix(in srgb, var(--c) 50%, transparent);
+  opacity: 0;
+  animation: nst-ember-rise var(--t) linear var(--dl) infinite;
+  will-change: transform, opacity;
+}
+.nst-embers i:nth-child(3n) { animation-name: nst-ember-rise-b; }
+@keyframes nst-ember-rise {
+  0% { transform: translate(0, 0) scale(1); opacity: 0; }
+  8% { opacity: 0.95; }
+  30% { transform: translate(calc(var(--dx) * 0.35), -32vh) scale(0.95); }
+  55% { opacity: 0.75; }
+  70% { transform: translate(calc(var(--dx) * -0.2), -62vh) scale(0.7); opacity: 0.5; }
+  100% { transform: translate(var(--dx), -96vh) scale(0.3); opacity: 0; }
+}
+@keyframes nst-ember-rise-b {
+  0% { transform: translate(0, 0) scale(1); opacity: 0; }
+  10% { opacity: 1; }
+  25% { opacity: 0.4; }
+  35% { transform: translate(calc(var(--dx) * -0.4), -28vh) scale(0.9); opacity: 0.9; }
+  65% { transform: translate(calc(var(--dx) * 0.5), -58vh) scale(0.6); opacity: 0.55; }
+  100% { transform: translate(calc(var(--dx) * -0.3), -90vh) scale(0.25); opacity: 0; }
+}
+.nst-embers b {
+  position: absolute;
+  left: var(--x);
+  bottom: -18vh;
+  width: calc(46vw * var(--s));
+  height: calc(34vh * var(--s));
+  margin-left: calc(-23vw * var(--s));
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #000000a0, #0a030680 40%, #0a030633 70%, transparent);
+  opacity: 0.7;
+  animation: nst-smoke var(--t) ease-in-out var(--dl) infinite alternate;
+}
+@keyframes nst-smoke {
+  0% { transform: translate(-6vw, 0) scale(1); opacity: 0.55; }
+  50% { opacity: 0.85; }
+  100% { transform: translate(6vw, -5vh) scale(1.18); opacity: 0.6; }
+}
+.nst-set .nst-embers b { opacity: 0.45; }
+.nst-pop.closing { animation: nst-pop-out 0.3s ease-in forwards; }
+@keyframes nst-pop-out { to { background-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .nst-embers { display: none; }
+}
+html.nst-lowfx .nst-embers b { display: none; }

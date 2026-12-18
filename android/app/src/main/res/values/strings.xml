@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Dạ Nguyệt Sát Thủ</string>
+    <string name="title_activity_main">Dạ Nguyệt Sát Thủ</string>
+    <string name="package_name">com.danguyetsatthu.game</string>
+    <string name="custom_url_scheme">com.danguyetsatthu.game</string>
+</resources>

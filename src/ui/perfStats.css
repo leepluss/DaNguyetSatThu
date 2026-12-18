@@ -1,0 +1,27 @@
+.nst-perf {
+  position: fixed;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 3px);
+  left: calc(env(safe-area-inset-left, 0px) + 4px);
+  z-index: 30;
+  display: none;
+  align-items: baseline;
+  gap: 8px;
+  padding: 1px 8px 2px;
+  border-radius: 999px;
+  background: #07080cb3;
+  opacity: 0.8;
+  font: 700 10px/1.2 var(--title);
+  color: #a2a5ae;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.nst-perf.on { display: flex; }
+.nst-perf b { font: 800 11px/1 var(--num); color: #ece4d4; font-variant-numeric: tabular-nums; }
+.nst-perf .warn b { color: #e9b65a; }
+.nst-perf .bad b { color: #ff6b7a; }
+.nst-perf-net[hidden] { display: none; }
+html.nst-touch .nst-perf { left: 50%; translate: -50% 0; }
+html.nst-mode-loading .nst-perf,
+html.nst-screen-open .nst-perf { display: none; }

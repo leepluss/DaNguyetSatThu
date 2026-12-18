@@ -1,0 +1,21 @@
+* text=auto
+*.bat -text
+*.command text eol=lf
+*.sh text eol=lf
+gradlew text eol=lf
+
+*.glb binary
+*.gltf -diff
+*.png binary
+*.jpg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.mp4 binary
+*.ogg binary
+*.mp3 binary
+*.m4a binary
+*.wav binary
+*.woff binary
+*.woff2 binary
+*.jar binary

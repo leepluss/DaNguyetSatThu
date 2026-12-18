@@ -1,0 +1,93 @@
+.nst-run-auto {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  right: calc(58px + var(--room-w, 120px));
+  min-width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  color: var(--silver);
+  -webkit-tap-highlight-color: transparent;
+  --hk-r: 15px;
+}
+.nst-run-auto.off-room { display: none; }
+.nst-run-auto-face {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #281117b8;
+  box-shadow: inset 0 0 0 1px #c9ccd355, 0 2px 6px #0008;
+  transition: background 0.18s, box-shadow 0.18s, color 0.18s;
+}
+.nst-run-auto svg { width: 18px; height: 18px; display: block; }
+.nst-run-auto-face { z-index: 1; margin-left: 6px; flex: none; }
+.nst-run-auto .nst-hkey { left: 21px; }
+.nst-run-auto-cap {
+  margin-left: -14px;
+  padding: 0 10px 0 18px;
+  height: 24px;
+  border-radius: 0 999px 999px 0;
+  background: #281117b8;
+  box-shadow: inset 0 0 0 1px #c9ccd333;
+  font: 700 12px/24px var(--title);
+  white-space: nowrap;
+  color: inherit;
+}
+.nst-run-auto.on .nst-run-auto-cap { background: #5c0914d0; box-shadow: inset 0 0 0 1px #ffb3a666; }
+@media (max-width: 800px) {
+  .nst-run-auto-cap { display: none; }
+}
+.nst-run-auto:hover { color: #fff; }
+.nst-run-auto:focus-visible { outline: none; }
+.nst-run-auto:focus-visible .nst-run-auto-face { outline: 2px solid var(--silver); outline-offset: 2px; }
+.nst-run-auto.on { color: #fff4ec; }
+.nst-run-auto.on .nst-run-auto-face {
+  background: radial-gradient(circle at 50% 35%, #e0384a, #8e0f22 75%);
+  box-shadow: inset 0 0 0 1px #ffb3a688, 0 0 12px #e0384a99, 0 2px 6px #000a;
+}
+.nst-run-auto-ring {
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+  background: conic-gradient(from 0deg, transparent 0 62%, #ffd2c8 80%, transparent 94%);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 2px), #000 calc(100% - 1.5px));
+  transition: opacity 0.2s;
+}
+.nst-run-auto.on .nst-run-auto-ring { opacity: 1; animation: nst-auto-spin 1.6s linear infinite; }
+@keyframes nst-auto-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .nst-run-auto.on .nst-run-auto-ring { animation: none; }
+}
+
+.nst-run-auto-note {
+  position: absolute;
+  z-index: 3;
+  top: 40px;
+  right: 104px;
+  max-width: min(320px, 55vw);
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: #281117d9;
+  box-shadow: inset 0 0 0 1px #c9ccd333, 0 4px 12px #000a;
+  color: var(--paper);
+  font: 600 12.5px/1.35 var(--body);
+  text-align: right;
+  opacity: 0;
+  translate: 0 -4px;
+  pointer-events: none;
+  transition: opacity 0.2s, translate 0.2s;
+}
+.nst-run-auto-note.show { opacity: 1; translate: 0 0; }
