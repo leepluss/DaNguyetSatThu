@@ -327,7 +327,8 @@ Tham số URL: `?seed=123` cố định bố cục, `?run` bỏ qua trại lửa
 
 ## 📄 Giấy phép và ghi công
 
-- **Mã nguồn**: giấy phép [MIT](LICENSE).
+- **Mã nguồn**: giấy phép [MIT](LICENSE), bản quyền thuộc leepluss.
+- **Hình ảnh, model, texture, SFX làm riêng cho game**: thuộc quyền sở hữu của tác giả, không nằm trong giấy phép MIT.
 - **Model và nhạc nền**: tài nguyên CC0 của KayKit (Kay Lousberg), Quaternius, Tennessippi, cộng đồng Meshy và các tác giả trên OpenGameArt.
 - **SFX**: tự tổng hợp bằng code trong [`tools/sfx/`](tools/sfx/README.md).
 - **Tranh truyện, ảnh Codex, ảnh giao diện, texture VFX**: tạo riêng cho dự án bằng GPT Image (OpenAI), xử lý bằng script trong `tools/`.

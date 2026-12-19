@@ -329,7 +329,8 @@ URL parameters: `?seed=123` fixes the layout, `?run` skips the camp, `?trial` op
 
 ## 📄 License and Credits
 
-- **Source code**: [MIT](LICENSE).
+- **Source code**: [MIT](LICENSE), copyright leepluss.
+- **Art, models, textures and SFX made for this game**: owned by the author and not covered by the MIT license.
 - **Models and music**: CC0 assets by KayKit (Kay Lousberg), Quaternius, Tennessippi, the Meshy community and OpenGameArt authors.
 - **SFX**: synthesized in code in [`tools/sfx/`](tools/sfx/README.md).
 - **Comics, codex art, UI art, VFX textures**: made for this project with GPT Image (OpenAI), processed by scripts in `tools/`.
