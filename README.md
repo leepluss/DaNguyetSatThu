@@ -4,7 +4,7 @@
 
 # Dạ Nguyệt Sát Thủ
 
-**Game hành động roguelite góc nhìn từ trên xuống · Web · Windows · Android**
+**Game action roguelite 3D góc nhìn từ trên xuống · Web · Windows · Android**
 
 [Tiếng Việt](README.md) &nbsp;|&nbsp; [English](README.en.md)
 
